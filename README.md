@@ -30,8 +30,18 @@ No fees, no owner, no upgradeability. One contract, one token (tUSD8).
 | Network | QDay Aevum Testnet (chain 44005) |
 | RPC | https://rpc-test.qday.info |
 | Token | tUSD8 `0x456569838f1d43009A91ebA4263147Afd7233483` (6 decimals) |
-| InvoicePay | _filled in after deploy_ |
+| InvoicePay | `0x5c396B10e96005D6988D58D8B74B2343966190e0` |
 | Explorer | https://explorer-test.qday.info |
+
+## Live deployment proof (11 Dec 2026)
+
+- Deploy tx: https://explorer-test.qday.info/tx/0x721511385d3ee1ea7b3bad6a3e2ab4ada4feef3cc9eb09bcdfb68fbf7facb98a
+- Contract: https://explorer-test.qday.info/address/0x5c396B10e96005D6988D58D8B74B2343966190e0
+- Demo invoice #0 (1 tUSD8, create → approve → pay into escrow → release):
+  - create: https://explorer-test.qday.info/tx/0x4de6353ffbdb3e7a940f82f59e1704e89ec6841e66dc2fde0d7b9c4274f368bc
+  - approve: https://explorer-test.qday.info/tx/0x09fd959a7c428e29f5e3b8c75be09b527e2adbac19e65d4aeb30257d490cd4e6
+  - pay: https://explorer-test.qday.info/tx/0x2fe29740ca3368504ad74b883fddda9875c6c0e33e8fd72e7dfba2a11ca0d58e
+  - release: https://explorer-test.qday.info/tx/0xab21eba87e92e1da2f4873c81855ebd6ce73525e7814561e7d907b09402a3dbe
 
 ## Run the tests
 
